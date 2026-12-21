@@ -1,6 +1,8 @@
 # Controlando-Easy-Servo-com-CLP-Delta-e-IHM-Samkoon
 Nesta aula prática da PoularasTech, iremos ver do zero ao comissionamento em bancada como controlar um Easy Servo utilizando CLP Delta (ISPSoft) e IHM Samkoon, com foco real em motion control e posicionamento.
 
+Video completo aqui: https://youtu.be/dlRRnkoyAOw?si=sM-Z4Y4b8xrNylF4
+
 A gente começa pela topologia de controle e pelo direcionamento das ligações físicas, passa pelo diagrama elétrico completo (CLP, IHM, driver e motor/eixo servo), entra na montagem na bancada, analisa a lógica de programação no CLP Delta (incluindo o bloco de função modular e a instrução DDRVI para posicionamento em 5 posições) e finaliza com a integração na IHM Samkoon e os testes práticos rodando ao vivo.
 
 📌 O QUE VOCÊ VAI APRENDER NESTE VÍDEO:
